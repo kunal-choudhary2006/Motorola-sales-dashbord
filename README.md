@@ -85,7 +85,7 @@ Through this project, I gained practical experience in:
 - Comparing brand and product performance.
 - Extracting meaningful business insights from data.
 # Screen Short/ Demo
-Show what dashbord looks like- 
+Show what dashbord looks like- https://github.com/kunal-choudhary2006/Motorola-sales-dashbord/blob/main/motorola%20sales%20analysis.png
 
 ## 👨‍💻 Author
 
